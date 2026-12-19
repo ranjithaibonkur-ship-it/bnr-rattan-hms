@@ -1,0 +1,6 @@
+{
+  "appId": "in.bnrrattan.hms",
+  "appName": "BNR RATTAN HMS",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
